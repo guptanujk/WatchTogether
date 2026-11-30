@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Together",
+  "version": "0.1.0",
+  "description": "Watch Netflix in sync with a friend, with chat.",
+  "content_scripts": [{
+    "matches": ["https://www.netflix.com/*"],
+    "js": ["content.js"],
+    "css": ["styles.css"],
+    "run_at": "document_start"
+  }],
+  "web_accessible_resources": [{
+    "resources": ["inject.js"],
+    "matches": ["https://www.netflix.com/*"]
+  }]
+}
