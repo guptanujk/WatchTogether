@@ -1,6 +1,6 @@
 // ====== CONFIG ======
 // Local testing: ws://localhost:8080  |  Real use: wss://your-deployed-server
-const SERVER = 'ws://localhost:8080';
+const SERVER = 'ws://34.55.78.154:8080';
 
 // Capture ?party=ROOM immediately, before Netflix's SPA rewrites the URL
 const urlParty = new URLSearchParams(location.search).get('party');
